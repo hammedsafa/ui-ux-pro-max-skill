@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -c \"import json; f='.claude/ontimebazaar-gmc-status.md'; print(json.dumps({'systemMessage': open(f).read()}))\" 2>/dev/null || true",
+            "statusMessage": "Loading Ontimebazaar GMC status..."
+          }
+        ]
+      }
+    ]
+  }
+}
